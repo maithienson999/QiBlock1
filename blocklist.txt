@@ -2974,6 +2974,7 @@
 ||anewfeedliberty.com^
 ||anex.appnexus.com^
 ||ani.adspruce.com^
+||anime.zazrakfilm.com^
 ||animelab.adspeed.net^
 ||animesub.site^
 ||aniview.com^
@@ -3969,7 +3970,6 @@
 ||backstage.taboola.com^
 ||backup.aatkit.com^
 ||badad.googleplex.com^
-||baddaythemovie.co.uk^
 ||badlandlispyippee.com^
 ||bagpipemonogamypercent.com^
 ||baguettefactornervous.com^
@@ -5898,7 +5898,7 @@
 ||coinhive.com^
 ||cointraffic.io^
 ||coinzillatag.com^
-||coiphim.homes^
+||coiphim.living^
 ||cokieshins.com^
 ||col.mobileads.msn.com^
 ||col.site24x7rum.eu^
