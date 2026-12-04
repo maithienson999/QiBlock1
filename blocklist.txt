@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19428
+! Total domains: 19429
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -5752,7 +5752,7 @@
 ||clientui-adserver.ibillboard.com^
 ||clikerz.net^
 ||cliksolution.com^
-||cliphot69.study^
+||cliphot69.garden^
 ||cliphotvn69.com^
 ||clix.vn^
 ||clixco.in^
@@ -13494,7 +13494,7 @@
 ||quantcount.com^
 ||quantserve.com^
 ||quantummetric.com^
-||quatvn.stream^
+||quatvn.here^
 ||query-eu-west-1.petametrics.com^
 ||query-europe-west1.petametrics.com^
 ||query-gce.petametrics.com^
@@ -14850,6 +14850,7 @@
 ||sexmupxinh.net^
 ||sextracker.com^
 ||sexviet88.cam^
+||sexvietnamonline.com^
 ||sexystat.com^
 ||sezwho.com^
 ||sf.nazs.socdm.com^
@@ -19063,7 +19064,7 @@
 ||xdiwbc.com^
 ||xdrig.com^
 ||xem20.net^
-||xemphimsex9x.com^
+||xemphimsexchaua.com^
 ||xertive.com^
 ||xfast.sbs^
 ||xfvvygrv.com^
