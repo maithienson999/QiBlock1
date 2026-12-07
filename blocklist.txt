@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19429
+! Total domains: 19451
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -380,6 +380,7 @@
 ||acobt.tech^
 ||acp-demo.adblade.com^
 ||acp-sh.adblade.com^
+||acquirecardedsullen.com^
 ||acquiredeceasedundress.com^
 ||acrdb.alphonso.tv^
 ||acridtwist.com^
@@ -2324,6 +2325,7 @@
 ||ae.pubmatic.com^
 ||aeffe3nhrua5hua.com^
 ||aegis.qq.com^
+||aelionvel.com^
 ||aelwynvel.com^
 ||aem-collector-22ylcwym.kgslb.com^
 ||aem-collector.daumkakao.io^
@@ -2650,6 +2652,7 @@
 ||alternativecpmgate.com^
 ||altnet.jp^
 ||altrooz.com^
+||alwfuwanl.in^
 ||alwingulla.com^
 ||alwxamfivx.com^
 ||alys.bilsyndication.com^
@@ -3750,6 +3753,7 @@
 ||astonishlandmassnervy.com^
 ||astraon255.net^
 ||astrategy.beacon.qq.com^
+||astronautlividlyreformer.com^
 ||astrsk.net^
 ||aswpsdkeu.com^
 ||aswpsdkus.com^
@@ -3875,6 +3879,7 @@
 ||awembd.com^
 ||awempire.com^
 ||aweprt.com^
+||awesomeoval.me^
 ||awhilediplomagloss.com^
 ||awin1.com^
 ||awjojjrimaf.in^
@@ -4259,6 +4264,7 @@
 ||bi.vhost.vn^
 ||bi.yeshen.com^
 ||bicolourprepossessstrong.com^
+||bicotbohfma.in^
 ||bid-apac.onetag-sys.com^
 ||bid-eu.onetag-sys.com^
 ||bid-g.onetag-sys.com^
@@ -4412,6 +4418,7 @@
 ||bm.annonce.cz^
 ||bm.moatads.com^
 ||bmmads.com^
+||bmnejivbdr.com^
 ||bms.zeptolab.com^
 ||bmycupptafr.com^
 ||bncloudfl.com^
@@ -5898,7 +5905,7 @@
 ||coinhive.com^
 ||cointraffic.io^
 ||coinzillatag.com^
-||coiphim.beer^
+||coiphim.autos^
 ||coiphimsexonline.com^
 ||cokieshins.com^
 ||col.mobileads.msn.com^
@@ -7952,6 +7959,7 @@
 ||floitcarites.com^
 ||floodingonion.com^
 ||floodprincipal.com^
+||floor.pbxai.com^
 ||floralrichardapprentice.com^
 ||flowerstreatment.com^
 ||flowgo.com^
@@ -8105,6 +8113,7 @@
 ||fwvc.adsafeprotected.com^
 ||fxclix.com^
 ||fxstyle.net^
+||fxtfdnbwlp.com^
 ||fxx5.com^
 ||fyber.com^
 ||fz.letv.com^
@@ -8546,6 +8555,7 @@
 ||greedseed.world^
 ||green.erne.co^
 ||greenplasticdua.com^
+||greentrafsa.com^
 ||grey.erne.co^
 ||greystripe.com^
 ||grid-bidder.criteo.com^
@@ -9909,7 +9919,6 @@
 ||keitaro1.cityads.com^
 ||kejet.net^
 ||kenhgamez.cc^
-||kenhsexviet.com^
 ||kernh41.com^
 ||ketads.com^
 ||ketchapp.org^
@@ -9943,6 +9952,7 @@
 ||kiynew.com^
 ||kjdvn1340-ads.blogspot.com^
 ||kkdeldurlxjjcz.com^
+||kl.expwycheapie.com^
 ||klangoo.com^
 ||klclick1.com^
 ||klick.vn^
@@ -10104,6 +10114,7 @@
 ||lbn.ru^
 ||lbs.eu-1-id5-sync.com^
 ||lby2kd27c.com^
+||lc.corinnesegue.rest^
 ||lcads.ru^
 ||lciapi.ninthdecimal.com^
 ||lcs.loginfra.com^
@@ -11416,6 +11427,7 @@
 ||mssdk32-normal.capcutapi.com^
 ||mstat.tpns.sh.tencent.com^
 ||mstat.tpns.tencent.com^
+||mstoqchbixqa.com^
 ||mstorer.net^
 ||mstr.sharethrough.com^
 ||mt.binmanoboles.com^
@@ -12468,6 +12480,7 @@
 ||pbstck.com^
 ||pbterra.com^
 ||pbx-ams1.corp.appnexus.com^
+||pbxai.com^
 ||pc-adroute.focas.jp^
 ||pc-mon-boot.capcutapi.com^
 ||pc-mon-normal-sg.capcutapi.com^
@@ -12822,6 +12835,7 @@
 ||pm.alcmpn.com^
 ||pm.everesttech.net^
 ||pm.w55c.net^
+||pmakzeshoa.in^
 ||pmddby.com^
 ||pmetrics.getclicky.com^
 ||pmfstream.appnexus.com^
@@ -13719,6 +13733,7 @@
 ||recs.engageya.com^
 ||recs.shareaholic.com^
 ||recv-wd.gridsumdissector.com^
+||red-article.pro^
 ||red-graybedevilother.com^
 ||red.aff-track.net^
 ||red.erne.co^
@@ -13854,6 +13869,7 @@
 ||republika.onet.pl^
 ||req.appads.in^
 ||req.startappservice.com^
+||reqstat.api.mega.co.nz^
 ||request-global.czilladx.com^
 ||request.adrcdn.com^
 ||request.czilladx.com^
@@ -14664,6 +14680,7 @@
 ||searchramp.com^
 ||sec.umeng.com^
 ||seccc.jasjas.xyz^
+||secpiqrprt.com^
 ||secretspiders.com^
 ||secure-assets.rubiconproject.com^
 ||secure-console.appnexus.com^
@@ -14852,6 +14869,7 @@
 ||sexmupxinh.net^
 ||sextracker.com^
 ||sexviet88.cam^
+||sexvietmovies.com^
 ||sexystat.com^
 ||sezwho.com^
 ||sf.nazs.socdm.com^
@@ -16492,6 +16510,7 @@
 ||therichkids.com^
 ||theweblocker.net^
 ||thgame.flygame.io^
+||thickteaching.com^
 ||thind.unityads.unity3d.com^
 ||thinknear.com^
 ||thirdrespect.com^
@@ -17124,6 +17143,7 @@
 ||ttt.onthe.io^
 ||ttus.tructiepbongda.me^
 ||tu.bawrelcuttail.com^
+||tu.dinomysstorm.com^
 ||tu.moatads.com^
 ||tube.buzzoola.com^
 ||tubeadvertising.eu^
@@ -17334,6 +17354,7 @@
 ||universe.send.microad.jp^
 ||universityonline.marketo.com^
 ||unkempt-hand.com^
+||unlinedsound.com^
 ||unlitui.com^
 ||unmalleableredistributeone.com^
 ||unoadsrv.com^
@@ -17343,6 +17364,7 @@
 ||untd.com^
 ||unthem.com^
 ||untidyquestion.com^
+||untiedsleepoffattorney.com^
 ||untimburra.com^
 ||unugilpcyxoep.com^
 ||unusuallypilgrim.com^
