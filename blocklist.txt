@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19451
+! Total domains: 19449
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -2977,7 +2977,6 @@
 ||anewfeedliberty.com^
 ||anex.appnexus.com^
 ||ani.adspruce.com^
-||anime.zazrakfilm.com^
 ||animelab.adspeed.net^
 ||animesub.site^
 ||aniview.com^
@@ -5905,8 +5904,7 @@
 ||coinhive.com^
 ||cointraffic.io^
 ||coinzillatag.com^
-||coiphim.autos^
-||coiphimsexonline.com^
+||coiphim.rest^
 ||cokieshins.com^
 ||col.mobileads.msn.com^
 ||col.site24x7rum.eu^
@@ -12588,6 +12586,7 @@
 ||phimmoichillz.top^
 ||phimsexhayvne.com^
 ||phimsexsuong3x.net^
+||phimsexvietnhat.net^
 ||phizzle.com^
 ||phluant.com^
 ||phoenix-widget.com^
@@ -14865,8 +14864,8 @@
 ||settings.luckyorange.net^
 ||sexadvertentiesite.nl^
 ||sexcounter.com^
-||sexgai3x.net^
 ||sexlist.com^
+||sexnhanh3x.net^
 ||sextracker.com^
 ||sexviet88.cam^
 ||sexviet88.ink^
@@ -15170,7 +15169,6 @@
 ||socketio.taplytics.com^
 ||socrates-1.adtarget.me^
 ||socrates-6-1.adtarget.me^
-||sofaflix.rest^
 ||sofia.trustx.org^
 ||sofire.baidu.com^
 ||soflopxl.com^
@@ -19032,6 +19030,7 @@
 ||www.youngle.tech^
 ||www.your-notice.com^
 ||www.zarpop.com^
+||www.zazrakfilm.com^
 ||www.zenadservices.net^
 ||www.zergnet.com^
 ||www.zxc.world^
@@ -19164,7 +19163,6 @@
 ||xmlwolf.com^
 ||xmlwolf.xml.ak-is2.net^
 ||xng.trbo.com^
-||xnhau.blog^
 ||xnhhzlkr.com^
 ||xnocffar.com^
 ||xo.gippedtutelo.cyou^
