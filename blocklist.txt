@@ -3826,6 +3826,7 @@
 ||audrte.com^
 ||augur.io^
 ||auiopt.unityads.unity3d.com^
+||aukin.org^
 ||aus.adspeed.net^
 ||ausoafab.net^
 ||australia-southeast1.ads.playground.xyz^
@@ -5904,7 +5905,7 @@
 ||coinhive.com^
 ||cointraffic.io^
 ||coinzillatag.com^
-||coiphim.boats^
+||coiphim.pics^
 ||cokieshins.com^
 ||col.mobileads.msn.com^
 ||col.site24x7rum.eu^
@@ -12585,8 +12586,7 @@
 ||phimhdc.com^
 ||phimmoichillz.top^
 ||phimsexhayvne.com^
-||phimsexsuong3x.net^
-||phimsexvietnhat.net^
+||phimsexmoi3xs.net^
 ||phizzle.com^
 ||phluant.com^
 ||phoenix-widget.com^
@@ -14013,7 +14013,6 @@
 ||rome.specificclick.net^
 ||room-event.log-global.aliyuncs.com^
 ||rophim1.space^
-||rophimz.id^
 ||rose.ixbt.com^
 ||rosenberg.appmetrica.webvisor.com^
 ||rosenberg.appmetrica.yandex.net^
@@ -14865,7 +14864,7 @@
 ||sexadvertentiesite.nl^
 ||sexcounter.com^
 ||sexlist.com^
-||sexmupxinh.cc^
+||sexmupxinh.net^
 ||sextracker.com^
 ||sexviet88.cam^
 ||sexviet88.ink^
@@ -17044,6 +17043,7 @@
 ||trafyield.com^
 ||traktortds.com^
 ||traktrafficflow.com^
+||trangphimsex.club^
 ||tranquilside.com^
 ||transpera.com^
 ||traq.li^
@@ -19030,7 +19030,6 @@
 ||www.youngle.tech^
 ||www.your-notice.com^
 ||www.zarpop.com^
-||www.zazrakfilm.com^
 ||www.zenadservices.net^
 ||www.zergnet.com^
 ||www.zxc.world^
@@ -19360,6 +19359,7 @@
 ||zarpop.com^
 ||zazmunokpvzi.com^
 ||zazporn.com^
+||zazrakfilm.com^
 ||zc.adswizz.com^
 ||zc.biz.weibo.com^
 ||zcoup.com^
