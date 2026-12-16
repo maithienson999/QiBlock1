@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19449
+! Total domains: 19448
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -13435,7 +13435,6 @@
 ||q.xmlrtb.com^
 ||q2adm.lgsmartad.com^
 ||q2h0x5l7gj8xdm5wdx8ht5szd4jw8nzq5klt8sr9sk2zjg6mtk0q8xzi0i9z.me^
-||q3ei4f.rophim10.asia^
 ||q6.yovoads.com^
 ||q6static.yovoads.com^
 ||qa-ads.nobid.com^
