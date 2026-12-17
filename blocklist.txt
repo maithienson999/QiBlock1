@@ -3826,7 +3826,6 @@
 ||audrte.com^
 ||augur.io^
 ||auiopt.unityads.unity3d.com^
-||aukin.org^
 ||aus.adspeed.net^
 ||ausoafab.net^
 ||australia-southeast1.ads.playground.xyz^
@@ -9917,7 +9916,7 @@
 ||ke.minterhazes.com^
 ||keitaro1.cityads.com^
 ||kejet.net^
-||kenhgamez.net^
+||kenhgamez.cc^
 ||kernh41.com^
 ||ketads.com^
 ||ketchapp.org^
@@ -14012,6 +14011,7 @@
 ||rome.specificclick.net^
 ||room-event.log-global.aliyuncs.com^
 ||rophim1.space^
+||rophimz.vc^
 ||rose.ixbt.com^
 ||rosenberg.appmetrica.webvisor.com^
 ||rosenberg.appmetrica.yandex.net^
