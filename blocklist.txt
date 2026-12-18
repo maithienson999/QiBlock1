@@ -5758,7 +5758,7 @@
 ||clientui-adserver.ibillboard.com^
 ||clikerz.net^
 ||cliksolution.com^
-||cliphot69.garden^
+||cliphot69.digital^
 ||cliphotvn69.com^
 ||clix.vn^
 ||clixco.in^
@@ -8327,7 +8327,7 @@
 ||ginchoirblessed.com^
 ||ginpithed.live^
 ||gionee.analytics.glance.inmobi.com^
-||giovang.hair^
+||giovang.cash^
 ||giraff.io^
 ||git.blueseed.tv^
 ||git.younetmedia.com^
@@ -14047,7 +14047,7 @@
 ||rpc.tapjoy.com^
 ||rpc.trafficfactory.biz^
 ||rpdn.relateddigital.com^
-||rphang.life^
+||rphang.phd^
 ||rpi-staging.adpopcorn.com^
 ||rpi.adpopcorn.com^
 ||rpx-s1.adangle.online^
