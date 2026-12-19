@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19448
+! Total domains: 19450
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -7916,6 +7916,7 @@
 ||file1.dangcongsan.vn^
 ||files.adform.net^
 ||files.bidtellect.com^
+||files.catbox.moe^
 ||filezoness.com^
 ||film4k.net^
 ||film4k.pl^
@@ -15167,6 +15168,7 @@
 ||socketio.taplytics.com^
 ||socrates-1.adtarget.me^
 ||socrates-6-1.adtarget.me^
+||sofaflix.beauty^
 ||sofia.trustx.org^
 ||sofire.baidu.com^
 ||soflopxl.com^
