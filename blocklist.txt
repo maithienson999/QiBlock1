@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19450
+! Total domains: 19451
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -6538,6 +6538,7 @@
 ||d313lzv9559yp9.cloudfront.net^
 ||d31qbv1cthcecs.cloudfront.net^
 ||d34r8q7sht0t9k.cloudfront.net^
+||d351izjhjvccs2.cloudfront.net^
 ||d38fey2d93vryi.cloudfront.net^
 ||d38psrni17bvxu.cloudfront.net^
 ||d3beefy8kd1pr7.cloudfront.net^
