@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19468
+! Total domains: 19470
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -283,6 +283,7 @@
 ||aan.amazon.com^
 ||aanetwork.vn^
 ||aanqylta.com^
+||aarems.org^
 ||aarth.net^
 ||aas-nv-a.aaxads.com^
 ||aatkit.com^
@@ -3997,6 +3998,7 @@
 ||bam.bam-x.com^
 ||bam.eu01.nr-data.net^
 ||bam.nr-data.net^
+||bancadeltempoidea.org^
 ||bango.net^
 ||banik.redigy.cz^
 ||bankingbloatedcaptive.com^
@@ -12600,6 +12602,7 @@
 ||philacct.com^
 ||phimhdc.com^
 ||phimmoichillz.top^
+||phimsexgai.blog^
 ||phimsexhayvne.com^
 ||phimsexmoi3xs.net^
 ||phizzle.com^
@@ -17063,7 +17066,6 @@
 ||trafyield.com^
 ||traktortds.com^
 ||traktrafficflow.com^
-||trangphimsex.club^
 ||tranquilside.com^
 ||transpera.com^
 ||traq.li^
