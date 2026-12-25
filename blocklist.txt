@@ -1,5 +1,5 @@
 ! Title: Combined Clean DNS Blocklist
-! Total domains: 19470
+! Total domains: 19469
 
 ||0a0d-d3l1vr.b-cdn.net^
 ||0i0i0i0.com^
@@ -14886,7 +14886,6 @@
 ||sexmupxinh.net^
 ||sextracker.com^
 ||sexviet88.cam^
-||sexviet88.ink^
 ||sexystat.com^
 ||sezwho.com^
 ||sf.nazs.socdm.com^
