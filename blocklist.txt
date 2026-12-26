@@ -5913,7 +5913,7 @@
 ||coinhive.com^
 ||cointraffic.io^
 ||coinzillatag.com^
-||coiphim.forum^
+||coiphim.christmas^
 ||cokieshins.com^
 ||col.mobileads.msn.com^
 ||col.site24x7rum.eu^
@@ -14032,7 +14032,7 @@
 ||rome.specificclick.net^
 ||room-event.log-global.aliyuncs.com^
 ||rophim1.space^
-||rophimz.cat^
+||rophimz.org.uk^
 ||rose.ixbt.com^
 ||rosenberg.appmetrica.webvisor.com^
 ||rosenberg.appmetrica.yandex.net^
@@ -18549,7 +18549,7 @@
 ||www.blueseed.tv^
 ||www.boffoadsfeeds.com^
 ||www.bollywoodmenswear.com^
-||www.bongdalu825.com^
+||www.bongdalu826.com^
 ||www.bounceexchange.com^
 ||www.branch.io^
 ||www.brand-display.com^
